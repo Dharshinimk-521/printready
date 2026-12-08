@@ -1,0 +1,303 @@
+
+{
+  "good.png": {
+    "Correct dimensions": "pass",
+    "High resolution": "pass",
+    "Aspect ratio match": "pass",
+    "Image sharpness": "pass",
+    "Background": "pass",
+    "Safe margin / text proximity": "warn",
+    "Colour mode: RGB": "pass",
+    "File format": "pass"
+  },
+  "good_02.png": {
+    "Correct dimensions": "pass",
+    "High resolution": "pass",
+    "Aspect ratio match": "pass",
+    "Image sharpness": "pass",
+    "Background": "pass",
+    "Safe margin / text proximity": "warn",
+    "Colour mode: RGB": "pass",
+    "File format": "pass"
+  },
+  "good_03.png": {
+    "Correct dimensions": "pass",
+    "High resolution": "pass",
+    "Aspect ratio match": "pass",
+    "Image sharpness": "pass",
+    "Background": "pass",
+    "Safe margin / text proximity": "warn",
+    "Colour mode: RGB": "pass",
+    "File format": "pass"
+  },
+  "good_04.png": {
+    "Correct dimensions": "pass",
+    "High resolution": "pass",
+    "Aspect ratio match": "pass",
+    "Image sharpness": "pass",
+    "Background": "pass",
+    "Safe margin / text proximity": "warn",
+    "Colour mode: RGB": "pass",
+    "File format": "pass"
+  },
+  "good_05.png": {
+    "Correct dimensions": "pass",
+    "High resolution": "pass",
+    "Aspect ratio match": "pass",
+    "Image sharpness": "pass",
+    "Background": "pass",
+    "Safe margin / text proximity": "warn",
+    "Colour mode: RGB": "pass",
+    "File format": "pass"
+  },
+  "low_dimensions.png": {
+    "Dimensions too small": "fail",
+    "Low resolution": "fail",
+    "Aspect ratio match": "pass",
+    "Image sharpness": "pass",
+    "Background": "pass",
+    "Safe margin / text proximity": "warn",
+    "Colour mode: RGB": "pass",
+    "File format": "pass"
+  },
+  "low_dimensions_02.png": {
+    "Dimensions too small": "fail",
+    "Low resolution": "fail",
+    "Aspect ratio match": "pass",
+    "Image sharpness": "pass",
+    "Background": "pass",
+    "Safe margin / text proximity": "warn",
+    "Colour mode: RGB": "pass",
+    "File format": "pass"
+  },
+  "low_dimensions_03.png": {
+    "Dimensions too small": "fail",
+    "Low resolution": "fail",
+    "Aspect ratio match": "pass",
+    "Image sharpness": "pass",
+    "Background": "pass",
+    "Safe margin / text proximity": "warn",
+    "Colour mode: RGB": "pass",
+    "File format": "pass"
+  },
+  "low_dimensions_04.png": {
+    "Dimensions too small": "fail",
+    "Low resolution": "fail",
+    "Aspect ratio match": "pass",
+    "Image sharpness": "pass",
+    "Background": "pass",
+    "Safe margin / text proximity": "warn",
+    "Colour mode: RGB": "pass",
+    "File format": "pass"
+  },
+  "low_dimensions_05.png": {
+    "Dimensions too small": "fail",
+    "High resolution": "pass",
+    "Aspect ratio match": "pass",
+    "Image sharpness": "pass",
+    "Background": "pass",
+    "Safe margin / text proximity": "warn",
+    "Colour mode: RGB": "pass",
+    "File format": "pass"
+  },
+  "blurry.png": {
+    "Correct dimensions": "pass",
+    "High resolution": "pass",
+    "Aspect ratio match": "pass",
+    "Blurry image detected": "fail",
+    "Background": "pass",
+    "Safe margin / text proximity": "warn",
+    "Colour mode: RGB": "pass",
+    "File format": "pass"
+  },
+  "blurry_02.png": {
+    "Correct dimensions": "pass",
+    "High resolution": "pass",
+    "Aspect ratio match": "pass",
+    "Blurry image detected": "fail",
+    "Background": "pass",
+    "Safe margin / text proximity": "warn",
+    "Colour mode: RGB": "pass",
+    "File format": "pass"
+  },
+  "blurry_03.png": {
+    "Correct dimensions": "pass",
+    "High resolution": "pass",
+    "Aspect ratio match": "pass",
+    "Blurry image detected": "fail",
+    "Background": "pass",
+    "Safe margin / text proximity": "warn",
+    "Colour mode: RGB": "pass",
+    "File format": "pass"
+  },
+  "blurry_04.png": {
+    "Correct dimensions": "pass",
+    "High resolution": "pass",
+    "Aspect ratio match": "pass",
+    "Blurry image detected": "fail",
+    "Background": "pass",
+    "Safe margin / text proximity": "warn",
+    "Colour mode: RGB": "pass",
+    "File format": "pass"
+  },
+  "blurry_05.png": {
+    "Correct dimensions": "pass",
+    "High resolution": "pass",
+    "Aspect ratio match": "pass",
+    "Blurry image detected": "fail",
+    "Background": "pass",
+    "Safe margin / text proximity": "warn",
+    "Colour mode: RGB": "pass",
+    "File format": "pass"
+  },
+  "transparent.png": {
+    "Correct dimensions": "pass",
+    "High resolution": "pass",
+    "Aspect ratio match": "pass",
+    "Image sharpness": "pass",
+    "Transparent background detected": "warn",
+    "Safe margin / text proximity": "warn",
+    "Colour mode: RGB": "pass",
+    "File format": "pass"
+  },
+  "transparent_02.png": {
+    "Correct dimensions": "pass",
+    "High resolution": "pass",
+    "Aspect ratio match": "pass",
+    "Image sharpness": "pass",
+    "Transparent background detected": "warn",
+    "Safe margin / text proximity": "warn",
+    "Colour mode: RGB": "pass",
+    "File format": "pass"
+  },
+  "transparent_03.png": {
+    "Correct dimensions": "pass",
+    "High resolution": "pass",
+    "Aspect ratio match": "pass",
+    "Image sharpness": "pass",
+    "Transparent background detected": "warn",
+    "Safe margin / text proximity": "warn",
+    "Colour mode: RGB": "pass",
+    "File format": "pass"
+  },
+  "transparent_04.png": {
+    "Correct dimensions": "pass",
+    "High resolution": "pass",
+    "Aspect ratio match": "pass",
+    "Image sharpness": "pass",
+    "Transparent background detected": "warn",
+    "Safe margin / text proximity": "warn",
+    "Colour mode: RGB": "pass",
+    "File format": "pass"
+  },
+  "transparent_05.png": {
+    "Correct dimensions": "pass",
+    "High resolution": "pass",
+    "Aspect ratio match": "pass",
+    "Image sharpness": "pass",
+    "Transparent background detected": "warn",
+    "Safe margin / text proximity": "warn",
+    "Colour mode: RGB": "pass",
+    "File format": "pass"
+  },
+  "small_file.jpeg": {
+    "Correct dimensions": "pass",
+    "High resolution": "pass",
+    "Aspect ratio match": "pass",
+    "Image sharpness": "pass",
+    "Background": "pass",
+    "Safe margin / text proximity": "warn",
+    "Colour mode: RGB": "pass",
+    "File format": "warn"
+  },
+  "small_file_02.jpeg": {
+    "Correct dimensions": "pass",
+    "High resolution": "pass",
+    "Aspect ratio match": "pass",
+    "Image sharpness": "pass",
+    "Background": "pass",
+    "Safe margin / text proximity": "warn",
+    "Colour mode: RGB": "pass",
+    "File format": "pass"
+  },
+  "small_file_03.jpeg": {
+    "Correct dimensions": "pass",
+    "High resolution": "pass",
+    "Aspect ratio match": "pass",
+    "Image sharpness": "pass",
+    "Background": "pass",
+    "Safe margin / text proximity": "warn",
+    "Colour mode: RGB": "pass",
+    "File format": "pass"
+  },
+  "small_file_04.jpeg": {
+    "Correct dimensions": "pass",
+    "High resolution": "pass",
+    "Aspect ratio match": "pass",
+    "Image sharpness": "pass",
+    "Background": "pass",
+    "Safe margin / text proximity": "warn",
+    "Colour mode: RGB": "pass",
+    "File format": "pass"
+  },
+  "small_file_05.jpeg": {
+    "Correct dimensions": "pass",
+    "High resolution": "pass",
+    "Aspect ratio match": "pass",
+    "Image sharpness": "pass",
+    "Background": "pass",
+    "Safe margin / text proximity": "warn",
+    "Colour mode: RGB": "pass",
+    "File format": "pass"
+  },
+  "wrong_aspect.png": {
+    "Correct dimensions": "pass",
+    "High resolution": "pass",
+    "Aspect ratio slightly off": "warn",
+    "Image sharpness": "pass",
+    "Background": "pass",
+    "Safe margin / text proximity": "warn",
+    "Colour mode: RGB": "pass",
+    "File format": "pass"
+  },
+  "wrong_aspect_02.png": {
+    "Correct dimensions": "pass",
+    "High resolution": "pass",
+    "Aspect ratio slightly off": "warn",
+    "Image sharpness": "pass",
+    "Background": "pass",
+    "Safe margin / text proximity": "warn",
+    "Colour mode: RGB": "pass",
+    "File format": "pass"
+  },
+  "wrong_aspect_03.png": {
+    "Correct dimensions": "pass",
+    "High resolution": "pass",
+    "Aspect ratio slightly off": "warn",
+    "Image sharpness": "pass",
+    "Background": "pass",
+    "Safe margin / text proximity": "warn",
+    "Colour mode: RGB": "pass",
+    "File format": "pass"
+  },
+  "wrong_aspect_04.png": {
+    "Correct dimensions": "pass",
+    "High resolution": "pass",
+    "Aspect ratio slightly off": "warn",
+    "Image sharpness": "pass",
+    "Background": "pass",
+    "Safe margin / text proximity": "warn",
+    "Colour mode: RGB": "pass",
+    "File format": "pass"
+  },
+  "wrong_aspect_05.png": {
+    "Correct dimensions": "pass",
+    "High resolution": "pass",
+    "Aspect ratio slightly off": "warn",
+    "Image sharpness": "pass",
+    "Background": "pass",
+    "Safe margin / text proximity": "warn",
+    "Colour mode: RGB": "pass",
+    "File format": "pass"
+  }
+}
